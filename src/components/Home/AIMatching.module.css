@@ -1,0 +1,164 @@
+.section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAFAFA 100%);
+    overflow: hidden;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.iconWrapper {
+    display: inline-flex;
+    padding: 1rem;
+    background: rgba(132, 94, 194, 0.1);
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.brainIcon {
+    color: var(--color-kobe);
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--color-text-main);
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+}
+
+.demoContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    flex-direction: column;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    width: 300px;
+    border: 1px solid var(--color-border);
+    position: relative;
+    z-index: 2;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.cardIcon {
+    color: var(--color-lavender);
+}
+
+.cardContent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skillTag,
+.reqTag {
+    background: var(--color-background);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+.reqTag {
+    background: #E0F7FA;
+    color: #006064;
+}
+
+.exp,
+.salary {
+    width: 100%;
+    margin-top: 0.5rem;
+    font-weight: 600;
+    color: var(--color-kobe);
+}
+
+.matchProcess {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 100px;
+    width: 100%;
+    max-width: 200px;
+}
+
+.connectionLine {
+    height: 2px;
+    background: var(--color-kobe);
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 0;
+    display: none;
+}
+
+.matchBadge {
+    background: var(--color-accent);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 700;
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.4);
+    z-index: 1;
+    position: relative;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    color: var(--color-text-main);
+}
+
+.checkIcon {
+    color: #43D9AD;
+}
+
+@media (min-width: 768px) {
+    .demoContainer {
+        flex-direction: row;
+    }
+
+    .matchProcess {
+        height: auto;
+        width: 150px;
+    }
+
+    .connectionLine {
+        display: block;
+    }
+}

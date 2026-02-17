@@ -1,0 +1,102 @@
+.section {
+    padding: 6rem 0;
+    background: linear-gradient(180deg, #FAFAFA 0%, #FFFFFF 100%);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--color-text-main);
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--color-border);
+    position: relative;
+}
+
+.icon {
+    color: var(--color-primary);
+    opacity: 0.5;
+    margin-bottom: 1rem;
+}
+
+.text {
+    font-size: 1.1rem;
+    color: var(--color-text-main);
+    margin-bottom: 2rem;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--color-background);
+}
+
+.name {
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
+.role {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+.cta {
+    text-align: center;
+    background: var(--color-kobe);
+    color: white;
+    padding: 3rem;
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: var(--shadow-lg);
+}
+
+.cta h3 {
+    font-size: 2rem;
+}
+
+.cta button {
+    background: white;
+    color: var(--color-kobe);
+    font-size: 1.1rem;
+}
+
+.cta button:hover {
+    background: var(--color-background);
+    transform: translateY(-2px);
+}

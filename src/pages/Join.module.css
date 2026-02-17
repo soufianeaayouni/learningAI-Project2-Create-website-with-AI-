@@ -1,0 +1,160 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    padding: 4rem 1rem;
+    align-items: start;
+}
+
+.formSection {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--color-border);
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.tab {
+    flex: 1;
+    padding: 1rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.activeTab {
+    color: var(--color-kobe);
+    border-bottom-color: var(--color-kobe);
+    background: rgba(132, 94, 194, 0.05);
+}
+
+.form h2 {
+    margin-bottom: 0.5rem;
+    color: var(--color-text-main);
+}
+
+.formSubtitle {
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--color-text-main);
+    font-size: 0.9rem;
+}
+
+.formGroup input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.formGroup input:focus {
+    border-color: var(--color-kobe);
+}
+
+.error {
+    background: #FFE5E5;
+    color: #D32F2F;
+    padding: 0.75rem;
+    border-radius: var(--radius-md);
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.loginLink {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.linkBtn {
+    color: var(--color-kobe);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.infoSection {
+    padding-top: 2rem;
+}
+
+.benefits {
+    margin-bottom: 4rem;
+}
+
+.benefits h3,
+.faq h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-main);
+}
+
+.benefits ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.benefits li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.1rem;
+    color: var(--color-text-main);
+}
+
+.check {
+    color: var(--color-secondary);
+}
+
+.faqItem {
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem 0;
+    cursor: pointer;
+}
+
+.faqQuestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    color: var(--color-text-main);
+}
+
+.faqAnswer {
+    margin-top: 0.75rem;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}

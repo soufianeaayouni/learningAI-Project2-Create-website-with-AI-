@@ -1,0 +1,116 @@
+.footer {
+    background-color: white;
+    padding: 4rem 0 1rem;
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+}
+
+.footerContent {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.brandSection {
+    max-width: 300px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-kobe);
+    margin-bottom: 1rem;
+}
+
+.tagline {
+    color: var(--color-text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.socials {
+    display: flex;
+    gap: 1rem;
+}
+
+.socials a {
+    color: var(--color-text-muted);
+    transition: color 0.3s ease;
+}
+
+.socials a:hover {
+    color: var(--color-kobe);
+}
+
+.linksSection h4,
+.newsletterSection h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: var(--color-text-main);
+}
+
+.linksSection ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.linksSection a {
+    color: var(--color-text-muted);
+}
+
+.linksSection a:hover {
+    color: var(--color-kobe);
+}
+
+.newsletterForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.inputGroup {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 1rem;
+    color: var(--color-text-muted);
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.inputGroup input:focus {
+    border-color: var(--color-kobe);
+}
+
+.consent {
+    display: flex;
+    align-items: start;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
